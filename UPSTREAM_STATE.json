@@ -1,14 +1,14 @@
 {
   "upstream": "yuhonas/free-exercise-db",
   "upstream_branch": "main",
-  "upstream_sha": "1932bd844ae839ec2d9bcdc95be43f49636ee0d4",
-  "upstream_committed_at": "2026-12-06T00:09:38Z",
-  "synced_at": "2026-12-07T04:27:28Z",
-  "exercise_count": 880,
+  "upstream_sha": "1970b4a8326c2e2f65d289aca7f9b7420fddf48e",
+  "upstream_committed_at": "2026-12-14T03:52:26Z",
+  "synced_at": "2026-12-14T04:32:21Z",
+  "exercise_count": 887,
   "image_count": 1746,
   "last_change": {
-    "added": 4,
-    "changed": 0,
+    "added": 7,
+    "changed": 160,
     "removed": 0,
     "images_retained_after_upstream_dropped_them": 0
   }
